@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.body {
+    min-width: 100vh;
+    width: 100%;
+    background: #f2f4f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.signup{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+    text-align: center;
+}
+h1{
+    font-size: 30px;
+    margin: 20px 15px;
+}
+.signup-form {
+    width: 450px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+p{
+    margin: 0px 15px 20px;
+}
+form{
+    width: 100%;
+    padding: 10px 15px;
+}
+form div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+form div input{
+    width: 100%;
+    height: 40px;
+    padding: 0 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #f5f6f7;
+    font-size: 15px;
+}
+
+.dob, .gender{
+    margin-top: 10px;
+    font-size: 13px;
+    color: #7e7f80;
+    margin-bottom: 5px;
+}
+.date-of-birth{
+    width: 100%;
+    margin-bottom: 10px;
+}
+.date-of-birth select{
+    width: 100%;
+    height: 30px;
+    border-radius: 6px;
+}
+
+.gender-value{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.gender-value div{
+    border: 1px solid #ccc;
+    padding: 0 10px;
+    gap: 50px;
+    border-radius: 6px;
+}
+.gender-value div input{
+    height: 20px;
+    width: 100%;
+    cursor: pointer;
+}
+span{
+    font-size: 12px;
+}
+
+button{
+    width: 180px;
+    text-align: center;
+    margin: 20px auto;
+    height: 40px;
+    background-color: green;
+    border: 0;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.link{
+    align-items: center;
+    font-size: 15px;
+    text-align: center;
+    padding-bottom: 2px;
+    font-family: sans-serif;
+}
